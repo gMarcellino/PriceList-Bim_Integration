@@ -1,6 +1,6 @@
 # test model and bSDD dictionaries
 
-Data accompanying the paper submitted to ITcon (Journal of Information Technology in Construction) on the recognition of the items of a regional price list in IFC models through bSDD dictionaries. [TODO: title and DOI of the paper]
+Data accompanying the paper submitted to ITcon (Journal of Information Technology in Construction) on the recognition of the items of a regional price list in IFC models through bSDD dictionaries. 
 
 ## Contents
 
