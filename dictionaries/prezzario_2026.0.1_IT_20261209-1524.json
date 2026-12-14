@@ -1,0 +1,1914 @@
+{
+  "ModelVersion": "2.0",
+  "OrganizationCode": "LIE",
+  "DictionaryCode": "prezzario",
+  "DictionaryName": "Prezzario Regione Veneto",
+  "DictionaryVersion": "2026.0.1",
+  "LanguageIsoCode": "it-IT",
+  "LanguageOnly": true,
+  "UseOwnUri": false,
+  "Status": "Preview",
+  "Classes": [
+    {
+      "Code": "01",
+      "Name": "OPERE EDILI"
+    },
+    {
+      "Code": "01.10",
+      "Name": "SOLAI"
+    },
+    {
+      "Code": "01.10.01",
+      "Name": "Fornitura e posa in opera di solai in opera interasse cm 60",
+      "Definition": "Solaio in opera per luci fino a m 6.00, costituito da travetti prefabbricati con armatura a traliccio e fondo in laterizio, posti a interasse di cm 60 e interposti elementi di laterizio, compreso il getto di completamento delle nervature e della cappa superiore di cm 4 eseguito in opera con l'impiego di calcestruzzo Rck 30 N/mmq, l'armatura metallica di dotazione, aggiuntiva e di ripartizione, con tondino di acciaio tipo B450C (acciaio B450C - NTC 2008 di cui al D.M. 14.01.2008) ad aderenza migliorata, le puntellazioni provvisorie fino a m 3.50 dal piano d'appoggio, esclusa la formazione di travi, cordoli e corree. Sono compresi l'onere per la formazione ed il disfacimento dei piani di lavoro, dei rompitratta, la bagnatura a fine lavoro, il rispetto della marcatura CE, la dichiarazione di prestazione (DOP/DDP) secondo quanto previsto dal regolamento EU 305/2011, l'uso di specifiche tecniche dei componenti edilizi e di cantiere, nonché di procedure tecniche, in sintonia con quanto previsto dal DM 24/12/2015 e ss.mm.ii. in materia di \"Criteri Ambientali Minimi\" e quanto altro necessario per dare il lavoro finito a regola d'arte."
+    },
+    {
+      "Code": "01.10.01.a",
+      "Name": "Per un'altezza del laterizio di cm 16 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 450",
+      "Definition": "Per un'altezza del laterizio di cm 16 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 450",
+      "Description": "Sottovoce dell'articolo 01.10.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.01.b",
+      "Name": "Per un'altezza del laterizio di cm 20 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 550",
+      "Definition": "Per un'altezza del laterizio di cm 20 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 550",
+      "Description": "Sottovoce dell'articolo 01.10.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.01.c",
+      "Name": "Per un'altezza del laterizio di cm 24 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 750, spessore cappa 5 cm anziché cm 4",
+      "Definition": "Per un'altezza del laterizio di cm 24 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 750, spessore cappa 5 cm anziché cm 4",
+      "Description": "Sottovoce dell'articolo 01.10.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.02",
+      "Name": "Fornitura e posa in opera di solai interasse fino A 60 cm",
+      "Definition": "Solaio in opera per luci fino a m 6.00, costituito da nervature parallele di conglomerato armato, compresa l'eventuale formazione di nervature di ripartizione nei solai di luce eccedente i 5,00 m, posti a interasse di cm 60 e interposti elementi di laterizio, compreso il getto di completamento delle nervature e della cappa superiore di cm 4 eseguito in opera con l'impiego di calcestruzzo Rck 30 N/mmq, l'armatura metallica di dotazione, aggiuntiva e di ripartizione, con tondino di acciaio tipo B450C ad aderenza migliorata, di mm 6 e maglia 20 x 20, le puntellazioni provvisorie fino a m 3.50 dal piano d'appoggio, esclusa la formazione di travi, cordoli e corree. Sono compresi l'onere per la formazione ed il disfacimento dei piani di lavoro, dei rompitratta, la bagnatura a fine lavoro, il rispetto della marcatura CE, la dichiarazione di prestazione (DOP/DDP) secondo quanto previsto dal regolamento EU 305/2011, l'uso di specifiche tecniche dei componenti edilizi e di cantiere, nonché di procedure tecniche, in sintonia con quanto previsto dal DM 24/12/2015 e ss.mm.ii. in materia di \"Criteri Ambientali Minimi\" e quanto altro necessario per dare il lavoro finito a regola d'arte."
+    },
+    {
+      "Code": "01.10.02.a",
+      "Name": "Per un'altezza del laterizio di cm 16 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 450",
+      "Definition": "Per un'altezza del laterizio di cm 16 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 450",
+      "Description": "Sottovoce dell'articolo 01.10.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.02.b",
+      "Name": "Per un'altezza del laterizio di cm 20 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 550",
+      "Definition": "Per un'altezza del laterizio di cm 20 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 550",
+      "Description": "Sottovoce dell'articolo 01.10.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.02.c",
+      "Name": "Per un'altezza del laterizio di cm 24 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 750",
+      "Definition": "Per un'altezza del laterizio di cm 24 e carichi fissi e di esercizio, oltre al peso proprio, fino a kg/mq 750",
+      "Description": "Sottovoce dell'articolo 01.10.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.10.10",
+      "Name": "Sovrapprezzo per solaio inclinato",
+      "Definition": "Maggiorazione per l'esecuzione in pendenza di qualsiasi tipo di solaio, di qualunque luce di calcolo ed a qualsiasi condizione di sovraccarico variabile."
+    },
+    {
+      "Code": "01.10.10.00",
+      "Name": "Sovrapprezzo per solaio inclinato",
+      "Definition": "Sovrapprezzo per solaio inclinato",
+      "Description": "Sottovoce dell'articolo 01.10.10, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.12",
+      "Name": "MURATURE – TRAMEZZATURE"
+    },
+    {
+      "Code": "01.12.17",
+      "Name": "Muratura portante in blocchi di laterizio alveolato",
+      "Definition": "Fornitura e posa in opera di muratura portante eseguita con blocchi semipieni di laterizio alveolato a faccia liscia, con densità apparente (esclusi i fori) 800 kg/mc; foratura minore 45%; conducibilità termica apparente 0.21 W/mK; resistenza meccanica caratteristica parallela ai fori maggiore o uguale a 10 N/mm2, perpendicolare ai fori maggiore o uguale a 2N/mm2"
+    },
+    {
+      "Code": "01.12.17.a",
+      "Name": "Muratura portante in blocchi di laterizio alveolato, spessore cm 30",
+      "Definition": "Muratura portante in blocchi di laterizio alveolato, spessore cm 30",
+      "Description": "Sottovoce dell'articolo 01.12.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.12.17.b",
+      "Name": "Muratura portante in blocchi di laterizio alveolato, spessore cm 35",
+      "Definition": "Muratura portante in blocchi di laterizio alveolato, spessore cm 35",
+      "Description": "Sottovoce dell'articolo 01.12.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.12.17.c",
+      "Name": "Muratura portante in blocchi di laterizio alveolato, spessore cm 38",
+      "Definition": "Muratura portante in blocchi di laterizio alveolato, spessore cm 38",
+      "Description": "Sottovoce dell'articolo 01.12.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.15",
+      "Name": "PAVIMENTI CALDI"
+    },
+    {
+      "Code": "01.15.21",
+      "Name": "Fornitura e posa di pavimento in lineolum in teli",
+      "Definition": "Fornitura e posa in opera di pavimento in linoleum omogeneo monostrato, calandrato su sopporto in juta e conforme alle norme UNI EN 548 e UNI EN 12466, costituito da conglomerato di ossipolimero oleoresinoso, farine di legno e sughero, resine naturali e pigmenti colorati, con finitura superficiale liscia o leggergente goffrata con aspetto tenuemente marmorizzato nel colore a scelta della D.L., con classe di resistenza al fuoco “1”. Il pavimento, prodotto in teli di altezza 200 cm, dovrà essere in possesso delle seguenti caratteristiche tecniche debitamente documentate dall'Appaltatore ed accettate dalla D.L."
+    },
+    {
+      "Code": "01.15.21.a",
+      "Name": "Pavimento in lineolum - a teli uniti da 2 mm marmorizzato",
+      "Definition": "Pavimento in lineolum - a teli uniti da 2 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo 01.15.21, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.15.21.b",
+      "Name": "Pavimento in lineolum - a teli uniti da 2,5 mm marmorizzato",
+      "Definition": "Pavimento in lineolum - a teli uniti da 2,5 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo 01.15.21, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.15.21.c",
+      "Name": "Pavimento in lineolum - a teli uniti da 3 mm marmorizzato",
+      "Definition": "Pavimento in lineolum - a teli uniti da 3 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo 01.15.21, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.15.23",
+      "Name": "Sovrapprezzo ai pavimenti lineolum",
+      "Definition": "Sovrapprezzo ai pavimenti in linoleum e/o linoleum sughero di qualsiasi tipo, ove non previsto nelle relative opere, per sigillatura a caldo, previa fresatura dei giunti, con cordone continuo termoplastico nel colore a scelta della D.L.."
+    },
+    {
+      "Code": "01.15.23.a",
+      "Name": "Sovrapprezzo ai pavimenti lineolum in teli",
+      "Definition": "Sovrapprezzo ai pavimenti lineolum in teli",
+      "Description": "Sottovoce dell'articolo 01.15.23, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23",
+      "Name": "SERRAMENTI IN LEGNO"
+    },
+    {
+      "Code": "01.23.02",
+      "Name": "Porte tamburate lisce impiallacciate",
+      "Definition": "Fornitura e posa in opera di porte interne tamburate lisce impiallacciate, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, rivestito sulle parti in vista da impiallacciatura pregiata, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente con ossatura in legno duro con elementi uniti mediante incastro o sistema di analoghe caratteristiche, anima costituita da nido d'ape in cartone plastificato dello spessore di 35 mm e maglie da 10 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore di 4 mm, con impiallacciatura in legno pregiato; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale del telaio e del battente mediante applicazione di due mani successive di vernice poliuretanica trasparente (neutra o colorata), nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.02.a",
+      "Name": "Porte tamburate lisce impiallacciate tanganica: ad un battente fino a mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate tanganica: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.b",
+      "Name": "Porte tamburate lisce impiallacciate tanganica: ad un battente oltre i mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate tanganica: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.c",
+      "Name": "Porte tamburate lisce impiallacciate tanganica: ad due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce impiallacciate tanganica: ad due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.d",
+      "Name": "Porte tamburate lisce impiallacciate tanganica: a due battenti oltre i mq 2.40",
+      "Definition": "Porte tamburate lisce impiallacciate tanganica: a due battenti oltre i mq 2.40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.e",
+      "Name": "Porte tamburate lisce impiallacciate tanganica: ad un battente fino a mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate tanganica: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.f",
+      "Name": "Porte tamburate lisce impiallacciate rovere: ad un battente oltre i mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate rovere: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.g",
+      "Name": "Porte tamburate lisce impiallacciate rovere: a due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce impiallacciate rovere: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.h",
+      "Name": "Porte tamburate lisce impiallacciate rovere: a due battenti oltre i mq 2,40",
+      "Definition": "Porte tamburate lisce impiallacciate rovere: a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.i",
+      "Name": "Porte tamburate lisce impiallacciate nazionale: ad un battente fino a mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate nazionale: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.l",
+      "Name": "Porte tamburate lisce impiallacciate nazionale: ad un battente oltre i mq 1,60",
+      "Definition": "Porte tamburate lisce impiallacciate nazionale: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.m",
+      "Name": "Porte tamburate lisce impiallacciate nazionale: a due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce impiallacciate nazionale: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.02.n",
+      "Name": "Porte tamburate lisce impiallacciate nazionale: a due battenti oltre i mq 2,40",
+      "Definition": "Porte tamburate lisce impiallacciate nazionale: a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.03",
+      "Name": "Porte tamburate liscie laminate con telaio in legno",
+      "Definition": "Fornitura e posa in opera di porte interne tamburate lisce rivestite in laminato plastico melaminico, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, rivestito sulle parti in vista da impiallacciatura in noce tanganica, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente con ossatura in legno duro con elementi uniti mediante incastro o sistema di analoghe caratteristiche, anima costituita da nido d'ape in cartone plastificato dello spessore di 35 mm e maglie da 10 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore di 4 mm, rifinite con laminato plastico melaminico liscio (lucido od opaco) o bucciato dello spessore di 1.2 mm nel colore e nell'aspetto a scelta della D.L.; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale delle parti in legno mediante applicazione di due mani successive divernice poliuretanica trasparente (neutra o colorata), nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.03.a",
+      "Name": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente fino a mq 1,60",
+      "Definition": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.03.b",
+      "Name": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente oltre i mq 1,60",
+      "Definition": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.03.c",
+      "Name": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.03.d",
+      "Name": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti oltre i mq 2,40",
+      "Definition": "Porte tamburate lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05",
+      "Name": "Porte tamburate lisce laccate",
+      "Definition": "Fornitura e posa in opera di porte interne tamburate lisce laccate, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente con ossatura in legno duro con elementi uniti mediante incastro o sistema di analoghe caratteristiche, anima costituita da nido d'ape in cartone plastificato dello spessore di 35 mm e maglie da 10 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) dello spessore di 4 mm; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale del telaio e del battente (anche in colori diversi) mediante applicazione di due o più mani successive di vernice poliuretanica con pigmenti coloranti stabili alla luce, finitura opaca o goffrata, nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo mediante applicazione di una mano di base, spazzolatura, eventuale stuccatura con stucco sintetico e carteggiatura, in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.05.a",
+      "Name": "Porte tamburate lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Definition": "Porte tamburate lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.b",
+      "Name": "Porte tamburate lisce laccate finitura opaca ad un battente oltre a mq 1,60",
+      "Definition": "Porte tamburate lisce laccate finitura opaca ad un battente oltre a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.c",
+      "Name": "Porte tamburate lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.d",
+      "Name": "Porte tamburate lisce laccate finitura opaca a due battenti foltre mq 2,40",
+      "Definition": "Porte tamburate lisce laccate finitura opaca a due battenti foltre mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.e",
+      "Name": "Porte tamburate lisce laccate finitura opaca goffrata ad un battente oltre i mq 2,40",
+      "Definition": "Porte tamburate lisce laccate finitura opaca goffrata ad un battente oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.f",
+      "Name": "Porte tamburate lisce laccate finitura goffrata ad un battente oltre i mq 1,60",
+      "Definition": "Porte tamburate lisce laccate finitura goffrata ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.g",
+      "Name": "Porte tamburate lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Definition": "Porte tamburate lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.05.h",
+      "Name": "Porte tamburate lisce laccate fiinitura goffrata a due battenti oltre i mq 2,40",
+      "Definition": "Porte tamburate lisce laccate fiinitura goffrata a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08",
+      "Name": "Porte piene lisce impiallacciate",
+      "Definition": "Fornitura e posa in opera di porte interne piene lisce impiallacciate, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, rivestito sulle parti in vista da impiallacciatura pregiata, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente, con battute in legno duro, in pannelli di truciolare forato, classe E1 (a bassissimo contenuto di formaldeide) dello spessore minimo di 35 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore di 4 mm, con impiallacciatura in legno pregiato; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale del telaio e del battente mediante applicazione di due mani successive di vernice poliuretanica trasparente (neutra o colorata), nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.08.a",
+      "Name": "Porte piene lisce impiallacciate noce tanganica: ad un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate noce tanganica: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.b",
+      "Name": "Porte piene lisce impiallacciate noce tanganica: ad un battente oltre i mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate noce tanganica: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.c",
+      "Name": "Porte piene lisce impiallacciate noce tanganica: a due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce impiallacciate noce tanganica: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.d",
+      "Name": "Porte piene lisce impiallacciate noce tanganica: a due battenti oltre i mq 2.40",
+      "Definition": "Porte piene lisce impiallacciate noce tanganica: a due battenti oltre i mq 2.40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.e",
+      "Name": "Porte piene lisce impiallacciate rovere: un battente fino a mq 1,60 un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate rovere: un battente fino a mq 1,60 un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.f",
+      "Name": "Porte piene lisce impiallacciate rovere: un battente oltre i mq 1,60 un battente oltre i mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate rovere: un battente oltre i mq 1,60 un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.g",
+      "Name": "Porte piene lisce impiallacciate rovere: due battenti fino a mq 2,40 due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce impiallacciate rovere: due battenti fino a mq 2,40 due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.h",
+      "Name": "Porte piene lisce impiallacciate rovere: due battenti oltre i mq 2,40 due battenti oltre i mq 2,40",
+      "Definition": "Porte piene lisce impiallacciate rovere: due battenti oltre i mq 2,40 due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.i",
+      "Name": "Porte piene lisce impiallacciate noce nazionale: ad un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate noce nazionale: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.l",
+      "Name": "Porte piene lisce impiallacciate noce nazionale: ad un battente oltre i mq 1,60",
+      "Definition": "Porte piene lisce impiallacciate noce nazionale: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.m",
+      "Name": "Porte piene lisce impiallacciate noce nazionale: a due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce impiallacciate noce nazionale: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.08.n",
+      "Name": "Porte piene lisce impiallacciate noce nazionale: a due battenti oltre i mq 2,40",
+      "Definition": "Porte piene lisce impiallacciate noce nazionale: a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.09",
+      "Name": "Porte piene lisce laminate con telaio in legno",
+      "Definition": "Fornitura e posa in opera di porte interne piene lisce rivestite in laminato plastico melaminico, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, rivestito sulle parti in vista da impiallacciatura in noce tanganica, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente, con battute in legno duro, in pannelli di truciolare forato, classe E1 (a bassissimo contenuto di formaldeide) dello spessore minimo di 35 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore di 4 mm, rifinite con laminato plastico melaminico liscio (lucido od opaco) o bucciato dello spessore di 1.2 mm nel colore e nell'aspetto a scelta della D.L.; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale delle parti in legno mediante applicazione di due mani successive divernice poliuretanica trasparente (neutra o colorata), nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.09.a",
+      "Name": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.09.b",
+      "Name": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente oltre i mq 1,60",
+      "Definition": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.09.c",
+      "Name": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.09.d",
+      "Name": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti oltre i mq 2,40",
+      "Definition": "Porte piene lisce laminate con telaio in legno laminato liscio o bucciato: a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11",
+      "Name": "Porte piene lisce laccate",
+      "Definition": "Fornitura e posa in opera di porte interne piene lisce rivestite in laminato plastico melaminico, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente, con battute in legno duro, in pannelli di truciolare forato, classe E1 (a bassissimo contenuto di formaldeide) dello spessore minimo di 35 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore rifinite con laminato plastico melaminico liscio (lucido od opaco) o bucciato dello spessore di 1.2 mm nel colore e nell'aspetto a scelta della D.L.; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale delle parti in legno mediante applicazione di due o più mani successive di vernice poliuretanica con pigmenti coloranti stabili alla luce, finitura opaca o goffrata, nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo mediante applicazione di una mano di base, spazzolatura, eventuale stuccatura con stucco sintetico e carteggiatura, in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.11.a",
+      "Name": "Porte piene lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.b",
+      "Name": "Porte piene lisce laccate finitura opaca ad un battente oltre i mq 1,60",
+      "Definition": "Porte piene lisce laccate finitura opaca ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.c",
+      "Name": "Porte piene lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.d",
+      "Name": "Porte piene lisce laccate finitura opaca a due battenti oltre i mq 2,40",
+      "Definition": "Porte piene lisce laccate finitura opaca a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.e",
+      "Name": "Porte piene lisce laccate finitura goffrata ad un battente fino a mq 1,60",
+      "Definition": "Porte piene lisce laccate finitura goffrata ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.f",
+      "Name": "Porte piene lisce laccate finitura goffrata ad un battente olte i mq 1,60",
+      "Definition": "Porte piene lisce laccate finitura goffrata ad un battente olte i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.g",
+      "Name": "Porte piene lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Definition": "Porte piene lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.11.h",
+      "Name": "Porte piene lisce laccate finitura goffrata a due battenti oltre i mq 2,40",
+      "Definition": "Porte piene lisce laccate finitura goffrata a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14",
+      "Name": "Porte listellari lisce impiallacciate",
+      "Definition": "Fornitura e posa in opera di porte interne listellari lisce impiallacciate, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, rivestito sulle parti in vista da impiallacciatura pregiata, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente, con battute in legno duro, in pannelli listellari in legno di abete o similare dello spessore minimo di 35 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) o con compensato di pioppo di prima scelta dello spessore di 4 mm, con impiallacciatura in legnopregiato; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale del telaio e del battente mediante applicazione di due mani successive di vernice poliuretanica trasparente (neutra o colorata), nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.14.a",
+      "Name": "Porte listellari lisce impiallacciate noce tanganica ad un battente fino a mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate noce tanganica ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.b",
+      "Name": "Porte listellari lisce impiallacciate noce tanganica ad un battente oltre i mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate noce tanganica ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.c",
+      "Name": "Porte listellari lisce impiallacciate noce tanganica ad due battenti fino a mq 2,4",
+      "Definition": "Porte listellari lisce impiallacciate noce tanganica ad due battenti fino a mq 2,4",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.d",
+      "Name": "Porte listellari lisce impiallacciate noce tanganica a due battenti oltre i mq 2,40",
+      "Definition": "Porte listellari lisce impiallacciate noce tanganica a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.e",
+      "Name": "Porte listellari lisce impiallacciate rovere ad un battente fino a mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate rovere ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.f",
+      "Name": "Porte listellari lisce impiallacciate noce tanganica ad un battente oltre i mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate noce tanganica ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.g",
+      "Name": "Porte listellari lisce impiallacciate rovere a due battenti fino a mq 2,4",
+      "Definition": "Porte listellari lisce impiallacciate rovere a due battenti fino a mq 2,4",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.h",
+      "Name": "Porte listellari lisce impiallacciate rovere a due battenti oltre i mq 2,40",
+      "Definition": "Porte listellari lisce impiallacciate rovere a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.i",
+      "Name": "Porte listellari lisce impiallacciate noce nazionale ad un battente fino a mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate noce nazionale ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.l",
+      "Name": "Porte listellari lisce impiallacciate noce nazionale ad un battente oltre i mq 1,60",
+      "Definition": "Porte listellari lisce impiallacciate noce nazionale ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.m",
+      "Name": "Porte listellari lisce impiallacciate noce nazionale a due battenti fino a mq 2,40",
+      "Definition": "Porte listellari lisce impiallacciate noce nazionale a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.14.n",
+      "Name": "Porte listellari lisce impiallacciate noce nazionale a due battenti oltre i mq 2.40",
+      "Definition": "Porte listellari lisce impiallacciate noce nazionale a due battenti oltre i mq 2.40",
+      "Description": "Sottovoce dell'articolo 01.23.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15",
+      "Name": "Porte listellari lisce laccate",
+      "Definition": "Fornitura e posa in opera di porte interne listellari lisce laccate, composte dai seguenti elementi principali: - falso telaio in legno di abete dello spessore minimo di 20 mm, posto in opera mediante zanche in lamiera d'acciaio e/o zocchetti in numero e dimensioni sufficienti per dare stabilità e tenuta all'intero serramento; - telaio fisso in legno di abete di prima scelta dello spessore minimo di 30 mm, completo di mostre (normali o maggiorate per locali piastrellati) fissate con incastri e collanti od altro sistema idoneo (sono escluse le chiodature in vista); falso telaio e telaio fisso di larghezza idonea per muri finiti fino a 15 cm; - battente, con battute in legno duro, in pannelli listellari in legno di abete o similare dello spessore minimo di 35 mm, rivestito sulle due facce con pannelli in MDF (mediumdensity) dello spessore di 4 mm; - ferramenta di portata, manovra e bloccaggio con caratteristiche e qualità idonee all'uso cui è destinata composta da tre cerniere in acciaio bronzato del tipo incassato od a tre gambi filettati, serratura con relative chiavi, gruppo maniglie in alluminio anodizzato del tipo antinfortunistico con eventuale sblocco di emergenza esterno, complete di placche, di tipo e colore a scelta della D.L.; - finitura superficiale del telaio e del battente (anche in colori diversi) mediante applicazione di due o più mani successive di vernice poliuretanica con pigmenti coloranti stabili alla luce, finitura opaca o goffrata, nell'aspetto a scelta della D.L., previa opportuna preparazione del fondo mediante applicazione di una mano di base, spazzolatura, eventuale stuccatura con stucco sintetico e carteggiatura, in modo da ottenere un supporto idoneo al successivo trattamento. Nel prezzo si intende compreso e compensato l'onere per le guarnizioni di tenuta, le sigillature, l'idonea campionatura completa di accessori che l'Appaltatore dovrà presentare prima dell'inizio dei lavori e quanto altro necessario per dare il lavoro finito a regola d'arte. Misurazione per luce netta di passaggio."
+    },
+    {
+      "Code": "01.23.15.a",
+      "Name": "Porte listellari lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Definition": "Porte listellari lisce laccate finitura opaca ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.b",
+      "Name": "Porte listellari lisce laccate finitura opaca ad un battente oltre i mq 1,60",
+      "Definition": "Porte listellari lisce laccate finitura opaca ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.c",
+      "Name": "Porte listellari lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Definition": "Porte listellari lisce laccate finitura opaca a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.d",
+      "Name": "Porte listellari lisce laccate finitura opaca a due battenti oltre i mq 2,40",
+      "Definition": "Porte listellari lisce laccate finitura opaca a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.e",
+      "Name": "Porte listellari lisce laccate finitura goffrata ad un battente fino a mq 1,60",
+      "Definition": "Porte listellari lisce laccate finitura goffrata ad un battente fino a mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.f",
+      "Name": "Porte listellari lisce laccate finitura goffrata ad un battente oltre i mq 1,60",
+      "Definition": "Porte listellari lisce laccate finitura goffrata ad un battente oltre i mq 1,60",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.g",
+      "Name": "Porte listellari lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Definition": "Porte listellari lisce laccate finitura goffrata a due battenti fino a mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.23.15.h",
+      "Name": "Porte listellari lisce laccate finitura goffrata a due battenti oltre i mq 2,40",
+      "Definition": "Porte listellari lisce laccate finitura goffrata a due battenti oltre i mq 2,40",
+      "Description": "Sottovoce dell'articolo 01.23.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.25",
+      "Name": "SERRAMENTI METALLICI E IN PVC"
+    },
+    {
+      "Code": "01.25.01",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali",
+      "Definition": "Fornitura e posa in opera di serramenti eseguiti con profilati estrusi di alluminio verniciato bianco RAL 9010 spess.50 micron. Spessore profili 80-90 mm normali. Profili a giunto aperto per tipi a), b), e),f). Completi di: -vetro camera 8-16-8; -controtelaio metallico; -guarnizione in EPDM o Neoprene; -accessori: maniglia tipo cremonese o cariglione e cerniere. Prestazioni: permeabilità all’aria classe 2 (UNI EN 12207); tenuta acqua classe 8° (UNI EN 12208); resistenza al carico del vento classe 3 e 5,2 WmqK, il sistema, mediante asole di drenaggio ed areazione in numero e dimensione idonei, dovrà garantire l'eliminazione di condense ed infiltrazioni dalle sedi dei vetri verso l'esterno; il serramento dovrà essere completo di idonei profili fermavetro a scatto con aggancio di sicurezza e coprifili interni; accessori di movimento e chiusura montati a contrasto senza lavorazioni meccaniche, costituiti da cerniere di adeguate dimensioni e comunque idonee a sopportare il peso compessivo della parte apribile secondo norma UNI 7525, sistema di chiusura multiplo mediante nottolini, gruppo maniglie nella tipologia, caratteristiche, forma e colore a scelta della D.L., eventuale cilindro serratura con relative chiavi."
+    },
+    {
+      "Code": "01.25.01.a",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x130 (0,91 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x130 (0,91 mq)",
+      "Description": "Sottovoce dell'articolo 01.25.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.25.01.b",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x150 (1,05 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x150 (1,05 mq)",
+      "Description": "Sottovoce dell'articolo 01.25.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.25.01.c",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x200 (1,40 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x200 (1,40 mq)",
+      "Description": "Sottovoce dell'articolo 01.25.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01.25.01.d",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x220 (1,54 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x220 (1,54 mq)",
+      "Description": "Sottovoce dell'articolo 01.25.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "11",
+      "Name": "OPERE IGIENICO - SANITARIE"
+    },
+    {
+      "Code": "11.01",
+      "Name": "IMPIANTO ANTINCENDIO"
+    },
+    {
+      "Code": "11.01.05",
+      "Name": "Cassetta pompieristica da incasso",
+      "Definition": "Cassetta pompieristica completa del tipo da incasso UNI 45 comprendente: - tubazione flessibile DN 45 UNI 9487 in nylon gommato completa di fascette stringitubo e raccordi normali in ottone EN 1982; - cassetta da incasso DN 45 sigillabile in acciaio verniciata grigio RAL7013; - rubinetto idrante 1\"1/2 x UNI 45 PN12 in ottone EN 1982; - lancia con getto frazionato a tre effetti con bocchello d=12 mm; - selletta portamanichetta; - portello portavetro in alluminio anodizzato; - lastra con fresatura fire glass; I componenti saranno realizzati secondo le norme citate o secondo la normativa italiana più recente in vigore. - Compresi - Fornitura e posa in opera della cassetta comprendente i materiali sopra indicati - cartello in ABS, con stampa serigrafica su un lato nelle dimensioni previste dalle norme, indicante il presidio antincendio; - materiale vario di installazione; - mensole per installazione su parete in muratura o in cartongesso; - e quant'altro necessario per l'installazione ultimata a regola d'arte."
+    },
+    {
+      "Code": "11.01.05.01",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=20m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=20m",
+      "Description": "Sottovoce dell'articolo 11.01.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "11.01.05.02",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=25m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=25m",
+      "Description": "Sottovoce dell'articolo 11.01.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "11.01.05.03",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=30m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=30m",
+      "Description": "Sottovoce dell'articolo 11.01.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12",
+      "Name": "OPERE TERMOIDRAULICHE"
+    },
+    {
+      "Code": "12.02",
+      "Name": "IMPIANTO AD ARIA ED ACQUA"
+    },
+    {
+      "Code": "12.02.13",
+      "Name": "Canale circolare spiroidale",
+      "Definition": "CANALE a sezione circolare in lamiera zincata per canali in vista o in appositi cavedi e/o cunicoli aventi le seguenti caratteristiche: diametro fino a 500 mm - spessore lamiera 8/10 mm; diametro da 501 mm a 1500 mm - spessore lamiera 10/10 mm; diametro oltre 1500 mm - spessore lamiera 12/10 mm. Le giunzioni tra i tronchi di canale dovranno essere realizzate con flange e bulloni in acciaio zincato e munite di guarnizione in materiale elastico per la perfetta tenuta. I canali saranno fissati alle strutture in ferro, travi, pilastri, piastre ecc. mediante profilati posti sotto i canali, sospesi con tenditori regolabili a vite. Deve essere prevista l'interposizione di spessori e anelli in gomma onde evitare vibrazioni alle strutture. I canali avranno supporti ed ancoraggi mediamente ogni 2/4 volte il diametro. I canali dovranno essere costruiti con curve ad ampio raggio per facilitare il flusso dell'aria. Tutte le curve ad angolo retto o aventi il raggio interno inferiore alla larghezza del canale o di grande sezione dovranno essere provviste di deflettori in lamiera.In ogni caso, se in fase d'esecuzione o collaudo si verificassero delle vibrazioni, l'installatore dovrà provvedere all'eliminazione mediante l'aggiunta di rinforzi, senza nessun compenso aggiuntivo. I canali verranno sigillati con mastice nelle gurnizioni e nei raccordi per ottenere una perfetta tenuta d'aria. Compresi: canalizzazione in lamiera zincata pressopiegata di qualsiasidimensione; pezzi speciali (curve, deflettori, cassoncini terminali per bocchette, baionette, flange, serrande di taratura in lamiera forata, portine di ispezione e per misura, terminali parapioggia per condotti di ventilazione filtri, ecc ); sfridi di lavorazione; materiale vario di consumo (guarnizioni, collari di giunzione, collanti, giunti in gomma antivibranti, ecc ); e quant'altro necessario per l'esecuzione ultimata a regola d'arte dei vari circuiti aeraulici."
+    },
+    {
+      "Code": "12.02.13.01",
+      "Name": "Canale circolare spiroidale D=80, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=80, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.02",
+      "Name": "Canale circolare spiroidale D=100, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=100, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.03",
+      "Name": "Canale circolare spiroidale D=125, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=125, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.04",
+      "Name": "Canale circolare spiroidale D=150, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=150, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.05",
+      "Name": "Canale circolare spiroidale D=200, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=200, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.06",
+      "Name": "Canale circolare spiroidale D=250, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=250, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.07",
+      "Name": "Canale circolare spiroidale D=300, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=300, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.08",
+      "Name": "Canale circolare spiroidale D=350, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=350, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.09",
+      "Name": "Canale circolare spiroidale D=400, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=400, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.10",
+      "Name": "Canale circolare spiroidale D=450, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=450, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "12.02.13.11",
+      "Name": "Canale circolare spiroidale D=500, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=500, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo 12.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM",
+      "Name": "OPERE EDILI CAM"
+    },
+    {
+      "Code": "01CAM.04",
+      "Name": "ISOLAMENTI TERMICI CAM (CRITERI AMBIENTALI MINIMI) - SISTEMI A CAPPOTTO"
+    },
+    {
+      "Code": "01CAM.04.03",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM",
+      "Definition": "Fornitura e posa in opera di sistema a cappotto con isolante in pannelli in polistirene espanso sinterizzato a cellule chiuse (EPS), rispondente ai CAM, conforme alla norma UNI EN 13163:2017, esente da CFC, HCF e HCFC, in classe E di reazione al fuoco secondo UNI EN 13501-1:2009, composto da una serie di elementi costruttivi (inclusi nel prezzo), secondo le linee guida ETAG004, quali: il collante per l’ancoraggio, il materiale isolante, i tasselli (in ragione di 6 per mq per spessore isolante uguale o superiore a 100 mm), il rasante, l'armatura (rete in tessuto di fibra di vetro), due mani di primer, strato di intonaco di fondo steso a spatola di almeno 3 mm di finitura (rivestimento con eventuale fondo adatto al sistema) e gli accessori (se non diversamente precisato). Esclusi, da conteggiare a parte, il profilo di partenza, le riquadrature dei vuoti e le bordature."
+    },
+    {
+      "Code": "01CAM.04.03.a",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 6, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 6, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.b",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 8, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 8, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.c",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 10, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 10, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.d",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 12, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 12, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.e",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 14, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 14, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.f",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 16, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 16, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.g",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 18, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 18, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.h",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 20, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 20, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.i",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 22, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 22, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "01CAM.04.03.l",
+      "Name": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 24, densità 32/35 kg/mc",
+      "Definition": "Cappotto in pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS) CAM - spessore cm 24, densità 32/35 kg/mc",
+      "Description": "Sottovoce dell'articolo 01CAM.04.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A",
+      "Name": "MATERIALI (ESCLUSE SPESE GENERALI E UTILE DELL'IMPRESA)"
+    },
+    {
+      "Code": "PR-A.04",
+      "Name": "LATERIZI E BLOCCHI"
+    },
+    {
+      "Code": "PR-A.04.09",
+      "Name": "Pignatte per solaio",
+      "Definition": "PIGNATTE PER SOLAIO"
+    },
+    {
+      "Code": "PR-A.04.09.a",
+      "Name": "Pignatte per solaio da cm 16x25x48",
+      "Definition": "Pignatte per solaio da cm 16x25x48",
+      "Description": "Sottovoce dell'articolo PR-A.04.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.04.09.b",
+      "Name": "Pignatte per solaio da cm 20x25x48",
+      "Definition": "Pignatte per solaio da cm 20x25x48",
+      "Description": "Sottovoce dell'articolo PR-A.04.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.04.09.c",
+      "Name": "Pignatte per solaio da cm 24x25x48",
+      "Definition": "Pignatte per solaio da cm 24x25x48",
+      "Description": "Sottovoce dell'articolo PR-A.04.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.04.13",
+      "Name": "Blocchi semipieni di laterizio alveolato rettangolare",
+      "Definition": "Blocchi semipieni di laterizio alveolato rettangolare, densità apparente (esclusi i fori) 800 kg/mc; foratura minore 45% conducibilità termica apparente 0.21 W/mK."
+    },
+    {
+      "Code": "PR-A.04.13.d",
+      "Name": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 30X19X25",
+      "Definition": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 30X19X25",
+      "Description": "Sottovoce dell'articolo PR-A.04.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.04.13.e",
+      "Name": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 35X19X25",
+      "Definition": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 35X19X25",
+      "Description": "Sottovoce dell'articolo PR-A.04.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.04.13.f",
+      "Name": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 38X19X25",
+      "Definition": "Blocchi semipieni di laterizio alveolato rettangolare dim. cm 38X19X25",
+      "Description": "Sottovoce dell'articolo PR-A.04.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06",
+      "Name": "ISOLAMENTI - COIBENTI – GIUNTI"
+    },
+    {
+      "Code": "PR-A.06.59",
+      "Name": "Adesivo e rasante",
+      "Definition": "Malta minerale bianca, eco-compatibile, idonea per l’incollaggio e la rasatura ad alta resistenza dei pannelli isolanti ad uso cappotto esterno, conducibilità termica minima 0,47 W/(mK) Reazione al fuoco classe A1 secondo l’EN 13501-1"
+    },
+    {
+      "Code": "PR-A.06.59.00",
+      "Name": "Adesivo e rasante",
+      "Definition": "Adesivo e rasante",
+      "Description": "Sottovoce dell'articolo PR-A.06.59, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.60",
+      "Name": "Rete di armatura per isolamenti termici",
+      "Definition": "Rete di armatura in fibra di vetro resistente idonea per il rinforzo di rasature su intonaci nuovi o da recuperare, per l’inserimento all’interno di sistemi termoisolanti a cappotto ed evitare lo scorrimento delle lastre, peso non inferiore a 160 g/mq e spessore inferiore ad 1 mm."
+    },
+    {
+      "Code": "PR-A.06.60.00",
+      "Name": "Rete di armatura per isolamenti termici",
+      "Definition": "Rete di armatura per isolamenti termici",
+      "Description": "Sottovoce dell'articolo PR-A.06.60, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.61",
+      "Name": "Tasselli universali con vite in acciaio per sistemi a cappotto",
+      "Definition": "Tasselli universali ad espansione con vite in acciaio con inserimento ad avvitamento, con rivestimento o posizionamento di elemento in polipropilene, eps o lana di roccia, per garantire l’assenza di ponte termico. Da posizionare con apposita Fresa Metallica Bivalente, possibilità di applicazione a filo pannello o incassato. I tasselli di lunghezza hanno lunghezza variabile a seconda dello spessore dei pannelli da posizionare."
+    },
+    {
+      "Code": "PR-A.06.61.a",
+      "Name": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 140 mm",
+      "Definition": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 140 mm",
+      "Description": "Sottovoce dell'articolo PR-A.06.61, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.61.b",
+      "Name": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 175 mm",
+      "Definition": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 175 mm",
+      "Description": "Sottovoce dell'articolo PR-A.06.61, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.61.c",
+      "Name": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 215 mm",
+      "Definition": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 215 mm",
+      "Description": "Sottovoce dell'articolo PR-A.06.61, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.61.d",
+      "Name": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 270 mm",
+      "Definition": "Tasselli universali con vite in acciaio per sistemi a cappotto lunghezza minima 270 mm",
+      "Description": "Sottovoce dell'articolo PR-A.06.61, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS)",
+      "Definition": "Pannelli di polistirene espanso sinterizzato a cellule chiuse (EPS), rispondente ai CAM, conforme alla norma UNI EN 13163:2017, esente da CFC, HCF e HCFC, in classe E di reazione al fuoco secondo UNI EN 13501-1:2009"
+    },
+    {
+      "Code": "PR-A.06.68.b",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 6 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 6 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.c",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 8 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 8 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.d",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 10 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 10 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.e",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 12 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 12 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.f",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 14 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 14 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.g",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 16 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 16 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.h",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 18 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 18 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.i",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 20 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 20 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.l",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 22 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 22 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.06.68.m",
+      "Name": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 24 cm",
+      "Definition": "Pannelli termoisolanti CAM in polistirene espanso sinterizzato a cellule chiuse (EPS), sp. 24 cm",
+      "Description": "Sottovoce dell'articolo PR-A.06.68, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.08",
+      "Name": "MATERIALI METALLICI"
+    },
+    {
+      "Code": "PR-A.08.01",
+      "Name": "Acciaio in barre",
+      "Definition": "Acciaio in barre ad aderenza migliorata per cemento armato"
+    },
+    {
+      "Code": "PR-A.08.01.b",
+      "Name": "Acciaio tipo B450C controllato",
+      "Definition": "Acciaio tipo B450C controllato",
+      "Description": "Sottovoce dell'articolo PR-A.08.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.08.02",
+      "Name": "Rete elettrosaldata",
+      "Definition": "Rete elettrosaldata in acciaio ad aderenza migliorata per cemento armato tipo B450C controllato"
+    },
+    {
+      "Code": "PR-A.08.02.00",
+      "Name": "Rete elettrosaldata tipo B450C",
+      "Definition": "Rete elettrosaldata tipo B450C",
+      "Description": "Sottovoce dell'articolo PR-A.08.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.09",
+      "Name": "PREFABBRICATI"
+    },
+    {
+      "Code": "PR-A.09.01",
+      "Name": "Travetti",
+      "Definition": "Travetti in cemento armato prefabbricati con armatura a traliccio e fondo in laterizio"
+    },
+    {
+      "Code": "PR-A.09.01.a",
+      "Name": "Travetti per sovraccarico fino a kn/mq 4,5",
+      "Definition": "Travetti per sovraccarico fino a kn/mq 4,5",
+      "Description": "Sottovoce dell'articolo PR-A.09.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.09.01.b",
+      "Name": "Travetti per sovraccarico fino a kn/mq 5,5",
+      "Definition": "Travetti per sovraccarico fino a kn/mq 5,5",
+      "Description": "Sottovoce dell'articolo PR-A.09.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.09.01.c",
+      "Name": "Travetti per sovraccarico fino a kn/mq 7,5",
+      "Definition": "Travetti per sovraccarico fino a kn/mq 7,5",
+      "Description": "Sottovoce dell'articolo PR-A.09.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.17",
+      "Name": "PAVIMENTI E RIVESTIMENTI"
+    },
+    {
+      "Code": "PR-A.17.34",
+      "Name": "Pavimento in lineolum in teli",
+      "Definition": "Pavimento in linoleum omogeneo monostrato, calandrato su sopporto in juta e conforme alle norme UNI EN 548 e UNI EN 12466, costituito da conglomerato di ossipolimero oleoresinoso, farine di legno e sughero, resine naturali e pigmenti colorati, con finitura superficiale liscia o leggergente goffrata con aspetto tenuemente marmorizzato nel colore a scelta della D.L., con classe di resistenza al fuoco “1”"
+    },
+    {
+      "Code": "PR-A.17.34.a",
+      "Name": "Pavimento in linoleum - a teli uniti da 2 mm marmorizzato",
+      "Definition": "Pavimento in linoleum - a teli uniti da 2 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo PR-A.17.34, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.17.34.b",
+      "Name": "Pavimento in linoleum - a teli uniti da 2,5 mm marmorizzato",
+      "Definition": "Pavimento in linoleum - a teli uniti da 2,5 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo PR-A.17.34, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.17.34.c",
+      "Name": "Pavimento in linoleum - a teli uniti da 3 mm marmorizzato",
+      "Definition": "Pavimento in linoleum - a teli uniti da 3 mm marmorizzato",
+      "Description": "Sottovoce dell'articolo PR-A.17.34, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.18",
+      "Name": "MATERIALI PER PITTORE E VERNICIATORE"
+    },
+    {
+      "Code": "PR-A.18.09",
+      "Name": "Rivestimento plastico continuo",
+      "Definition": "RIVESTIMENTO PLASTICO CONTINUO"
+    },
+    {
+      "Code": "PR-A.18.09.b",
+      "Name": "Rivestimento plastico continuo acrilico per esterni",
+      "Definition": "Rivestimento plastico continuo acrilico per esterni",
+      "Description": "Sottovoce dell'articolo PR-A.18.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21",
+      "Name": "SERRAMENTI IN LEGNO"
+    },
+    {
+      "Code": "PR-A.21.01",
+      "Name": "Porte tamburate lisce impiallacciate",
+      "Definition": "PORTE TAMBURATE LISCE IMPIALLACCIATE"
+    },
+    {
+      "Code": "PR-A.21.01.a",
+      "Name": "Porte tamburate lisce impiallacciate in noce tanganica",
+      "Definition": "Porte tamburate lisce impiallacciate in noce tanganica",
+      "Description": "Sottovoce dell'articolo PR-A.21.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.01.b",
+      "Name": "Porte tamburate lisce impiallacciate in rovere",
+      "Definition": "Porte tamburate lisce impiallacciate in rovere",
+      "Description": "Sottovoce dell'articolo PR-A.21.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.01.c",
+      "Name": "Porte tamburate lisce impiallacciate in noce nazionale",
+      "Definition": "Porte tamburate lisce impiallacciate in noce nazionale",
+      "Description": "Sottovoce dell'articolo PR-A.21.01, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.02",
+      "Name": "Porte tamburate liscie laminate con telaio in legno",
+      "Definition": "PORTE TAMBURATE LISCIE LAMINATE CON TELAIO IN LEGNO"
+    },
+    {
+      "Code": "PR-A.21.02.00",
+      "Name": "Porte tamburate liscie laminate con telaio in legno",
+      "Definition": "Porte tamburate liscie laminate con telaio in legno",
+      "Description": "Sottovoce dell'articolo PR-A.21.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.03",
+      "Name": "Porte tamburate lisce laccate",
+      "Definition": "PORTE TAMBURATE LISCE LACCATE"
+    },
+    {
+      "Code": "PR-A.21.03.00",
+      "Name": "Porte tamburate lisce laccate",
+      "Definition": "Porte tamburate lisce laccate",
+      "Description": "Sottovoce dell'articolo PR-A.21.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.03.G",
+      "Name": "Porte tamburate lisce laccate finitura goffrata",
+      "Definition": "Porte tamburate lisce laccate finitura goffrata",
+      "Description": "Non presente nel prezzario della Regione Veneto: prodotto aggiunto per voci senza prodotto corrispondente."
+    },
+    {
+      "Code": "PR-A.21.04",
+      "Name": "Porte piene lisce impiallacciate",
+      "Definition": "PORTE PIENE LISCE IMPIALLACCIATE"
+    },
+    {
+      "Code": "PR-A.21.04.a",
+      "Name": "Porte piene lisce impiallacciate in noce tanganica",
+      "Definition": "Porte piene lisce impiallacciate in noce tanganica",
+      "Description": "Sottovoce dell'articolo PR-A.21.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.04.b",
+      "Name": "Porte piene lisce impiallacciate in rovere",
+      "Definition": "Porte piene lisce impiallacciate in rovere",
+      "Description": "Sottovoce dell'articolo PR-A.21.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.04.c",
+      "Name": "Porte piene lisce impiallacciate in noce nazionale",
+      "Definition": "Porte piene lisce impiallacciate in noce nazionale",
+      "Description": "Sottovoce dell'articolo PR-A.21.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.05",
+      "Name": "Porte piene lisce laminate con telaio in legno",
+      "Definition": "PORTE PIENE LISCE LAMINATE CON TELAIO IN LEGNO"
+    },
+    {
+      "Code": "PR-A.21.05.00",
+      "Name": "Porte piene lisce laminate con telaio in legno",
+      "Definition": "Porte piene lisce laminate con telaio in legno",
+      "Description": "Sottovoce dell'articolo PR-A.21.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.06",
+      "Name": "Porte piene lisce laccate",
+      "Definition": "PORTE PIENE LISCE LACCATE"
+    },
+    {
+      "Code": "PR-A.21.06.00",
+      "Name": "Porte piene lisce laccate",
+      "Definition": "Porte piene lisce laccate",
+      "Description": "Sottovoce dell'articolo PR-A.21.06, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.06.G",
+      "Name": "Porte piene lisce laccate finitura goffrata",
+      "Definition": "Porte piene lisce laccate finitura goffrata",
+      "Description": "Non presente nel prezzario della Regione Veneto: prodotto aggiunto per voci senza prodotto corrispondente."
+    },
+    {
+      "Code": "PR-A.21.07",
+      "Name": "Porte listellari lisce impiallacciate",
+      "Definition": "PORTE LISTELLARI LISCE IMPIALLACCIATE"
+    },
+    {
+      "Code": "PR-A.21.07.a",
+      "Name": "Porte listellari lisce impiallacciate in noce tanganica",
+      "Definition": "Porte listellari lisce impiallacciate in noce tanganica",
+      "Description": "Sottovoce dell'articolo PR-A.21.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.07.b",
+      "Name": "Porte listellari lisce impiallacciate in rovere",
+      "Definition": "Porte listellari lisce impiallacciate in rovere",
+      "Description": "Sottovoce dell'articolo PR-A.21.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.07.c",
+      "Name": "Porte listellari lisce impiallacciate in noce nazionale",
+      "Definition": "Porte listellari lisce impiallacciate in noce nazionale",
+      "Description": "Sottovoce dell'articolo PR-A.21.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.08",
+      "Name": "Porte listellari lisce laccate",
+      "Definition": "PORTE LISTELLARI LISCE LACCATE"
+    },
+    {
+      "Code": "PR-A.21.08.00",
+      "Name": "Porte listellari lisce laccate",
+      "Definition": "Porte listellari lisce laccate",
+      "Description": "Sottovoce dell'articolo PR-A.21.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.21.08.G",
+      "Name": "Porte listellari lisce laccate finitura goffrata",
+      "Definition": "Porte listellari lisce laccate finitura goffrata",
+      "Description": "Non presente nel prezzario della Regione Veneto: prodotto aggiunto per voci senza prodotto corrispondente."
+    },
+    {
+      "Code": "PR-A.67",
+      "Name": "IMPIANTO ANTINCENDIO"
+    },
+    {
+      "Code": "PR-A.67.05",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2",
+      "Definition": "CASSETTA POMPIERISTICA DA INCASSO DN 45 UNI EN 671/2"
+    },
+    {
+      "Code": "PR-A.67.05.01",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=20 m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=20 m",
+      "Description": "Sottovoce dell'articolo PR-A.67.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.67.05.02",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=25 m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=25 m",
+      "Description": "Sottovoce dell'articolo PR-A.67.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.67.05.03",
+      "Name": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=30 m",
+      "Definition": "Cassetta pompieristica da incasso DN 45 UNI EN 671/2 manichetta L=30 m",
+      "Description": "Sottovoce dell'articolo PR-A.67.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71",
+      "Name": "IMPIANTO AD ARIA ED ACQUA"
+    },
+    {
+      "Code": "PR-A.71.13",
+      "Name": "Canale circolare spiroidale",
+      "Definition": "CANALE CIRCOLARE SPIROIDALE"
+    },
+    {
+      "Code": "PR-A.71.13.01",
+      "Name": "Canale circolare spiroidale D=80, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=80, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.02",
+      "Name": "Canale circolare spiroidale D=100, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=100, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.03",
+      "Name": "Canale circolare spiroidale D=125, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=125, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.04",
+      "Name": "Canale circolare spiroidale D=150, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=150, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.05",
+      "Name": "Canale circolare spiroidale D=200, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=200, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.06",
+      "Name": "Canale circolare spiroidale D=250, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=250, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.07",
+      "Name": "Canale circolare spiroidale D=300, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=300, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.08",
+      "Name": "Canale circolare spiroidale D=350, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=350, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.09",
+      "Name": "Canale circolare spiroidale D=400, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=400, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.10",
+      "Name": "Canale circolare spiroidale D=450, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=450, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.71.13.11",
+      "Name": "Canale circolare spiroidale D=500, spessore sei decimi",
+      "Definition": "Canale circolare spiroidale D=500, spessore sei decimi",
+      "Description": "Sottovoce dell'articolo PR-A.71.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.98",
+      "Name": "MATERIALI VARI - 2"
+    },
+    {
+      "Code": "PR-A.98.82",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali",
+      "Definition": "SERRAMENTI FINESTRE E PORTE FINESTRE IN ALLUMINIO A UN BATTENTE NORMALI"
+    },
+    {
+      "Code": "PR-A.98.82.a",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x130 (0,91 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x130 (0,91 mq)",
+      "Description": "Sottovoce dell'articolo PR-A.98.82, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.98.82.b",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x150 (1,05 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x150 (1,05 mq)",
+      "Description": "Sottovoce dell'articolo PR-A.98.82, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.98.82.c",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x200 (1,40 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x200 (1,40 mq)",
+      "Description": "Sottovoce dell'articolo PR-A.98.82, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-A.98.82.d",
+      "Name": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x220 (1,54 mq)",
+      "Definition": "Serramenti finestre e porte finestre in alluminio a un battente normali serramento base 70x220 (1,54 mq)",
+      "Description": "Sottovoce dell'articolo PR-A.98.82, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B",
+      "Name": "SEMILAVORATI (ESCLUSE SPESE GENERALI E UTILE DELL'IMPRESA)"
+    },
+    {
+      "Code": "PR-B.01",
+      "Name": "MALTE"
+    },
+    {
+      "Code": "PR-B.01.11",
+      "Name": "Malta bastarda",
+      "Definition": "MALTA BASTARDA"
+    },
+    {
+      "Code": "PR-B.01.11.a",
+      "Name": "Malta bastarda con mc 0.90 di malta di calce in pasta e sabbia e kg 100 di cemento",
+      "Definition": "Malta bastarda con mc 0.90 di malta di calce in pasta e sabbia e kg 100 di cemento",
+      "Description": "Sottovoce dell'articolo PR-B.01.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.01.16",
+      "Name": "Malta cementizia adesiva per posa piastrelle",
+      "Definition": "MALTA CEMENTIZIA ADESIVA PER POSA PIASTRELLE"
+    },
+    {
+      "Code": "PR-B.01.16.00",
+      "Name": "Malta cementizia adesiva per posa piastrelle",
+      "Definition": "Malta cementizia adesiva per posa piastrelle",
+      "Description": "Sottovoce dell'articolo PR-B.01.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02",
+      "Name": "CALCESTRUZZI"
+    },
+    {
+      "Code": "PR-B.02.02",
+      "Name": "Calcestruzzo durevole preconfezionato X0",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, in classe di esposizione (UNI 11104) X0, e con classe di resistenza a 28 giorni di maturazione"
+    },
+    {
+      "Code": "PR-B.02.02.a",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 20/25",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 20/25",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.02.b",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 25/30",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 25/30",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.02.c",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.02.d",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.02.e",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.02.f",
+      "Name": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato X0 classe di lavorabilità S3 (semifluida), classe di esposizione X0, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.02, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.03",
+      "Name": "Calcestruzzo durevole preconfezionato XC1",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 300 kg/mc, in classe di esposizione (UNI 11104) XC1, e con classe di resistenza a 28 giorni di maturazione"
+    },
+    {
+      "Code": "PR-B.02.03.b",
+      "Name": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 25/30",
+      "Definition": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 25/30",
+      "Description": "Sottovoce dell'articolo PR-B.02.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.03.c",
+      "Name": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.03.d",
+      "Name": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.03.e",
+      "Name": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.03.f",
+      "Name": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XC1 classe di lavorabilità S3 (semifluida), classe di esposizione XC1, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.03, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.04",
+      "Name": "Calcestruzzo durevole preconfezionato XC2",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 300 kg/mc, in classe di esposizione (UNI 11104) XC2, e con classe di resistenza a 28 giorni di maturazione"
+    },
+    {
+      "Code": "PR-B.02.04.a",
+      "Name": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 25/30",
+      "Definition": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 25/30",
+      "Description": "Sottovoce dell'articolo PR-B.02.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.04.b",
+      "Name": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.04.c",
+      "Name": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.04.d",
+      "Name": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.04.e",
+      "Name": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XC2 classe di lavorabilità S3 (semifluida), classe di esposizione XC2, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.04, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.05",
+      "Name": "Calcestruzzo durevole preconfezionato XC3",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minido di cemento 320 kg/mc, in classe di esposizione (UNI 11104) XC3, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.05.a",
+      "Name": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.05.b",
+      "Name": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.05.c",
+      "Name": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.05.d",
+      "Name": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XC3 classe di lavorabilità S3 (semifluida), classe di esposizione XC3, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.05, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.06",
+      "Name": "Calcestruzzo durevole preconfezionato XC4",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 340 kg/mc, in classe di esposizione (UNI 11104) XC4, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.06.a",
+      "Name": "Calcestruzzo durevole preconfezionato XC4 classe di lavorabilità S3 (semifluida), classe di esposizione XC4, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XC4 classe di lavorabilità S3 (semifluida), classe di esposizione XC4, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.06, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.06.b",
+      "Name": "Calcestruzzo durevole preconfezionato XC4 classe di lavorabilità S3 (semifluida), classe di esposizione XC4, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XC4 classe di lavorabilità S3 (semifluida), classe di esposizione XC4, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.06, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.07",
+      "Name": "Calcestruzzo durevole preconfezionato XD1",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 320 kg/mc, in classe di esposizione (UNI 11104) XD1, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.07.a",
+      "Name": "Calcestruzzo durevole preconfezionato XD1classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XD1classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.07.b",
+      "Name": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.07.c",
+      "Name": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.07.d",
+      "Name": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XD1 classe di lavorabilità S3 (semifluida), classe di esposizione XD1, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.07, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.08",
+      "Name": "Calcestruzzo durevole preconfezionato XD2",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 340 kg/mc, in classe di esposizione (UNI 11104) XD2, e con classe di esistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.08.a",
+      "Name": "Calcestruzzo durevole preconfezionato XD2 classe di lavorabilità S3 (semifluida), classe di esposizione XD2, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XD2 classe di lavorabilità S3 (semifluida), classe di esposizione XD2, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.08.b",
+      "Name": "Calcestruzzo durevole preconfezionato XD2 classe di lavorabilità S3 (semifluida), classe di esposizione XD2, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XD2 classe di lavorabilità S3 (semifluida), classe di esposizione XD2, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.08, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.09",
+      "Name": "Calcestruzzo durevole preconfezionato XD3",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 360 kg/mc, in classe di esposizione (UNI 11104) XD3, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.09.a",
+      "Name": "Calcestruzzo durevole preconfezionato XD3 classe di lavorabilità S3 (semifluida), classe di esposizione XD3, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XD3 classe di lavorabilità S3 (semifluida), classe di esposizione XD3, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.09, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.10",
+      "Name": "Calcestruzzo durevole preconfezionato XS1",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 340 kg/mc, in classe di esposizione (UNI 11104) XS1, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.10.a",
+      "Name": "Calcestruzzo durevole preconfezionato XS1 classe di lavorabilità S3 (semifluida), classe di esposizione XS1, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XS1 classe di lavorabilità S3 (semifluida), classe di esposizione XS1, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.10, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.10.b",
+      "Name": "Calcestruzzo durevole preconfezionato XS1 classe di lavorabilità S3 (semifluida), classe di esposizione XS1, C 40/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XS1 classe di lavorabilità S3 (semifluida), classe di esposizione XS1, C 40/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.10, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.11",
+      "Name": "Calcestruzzo durevole preconfezionato XS2",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 360 kg/mc, in classe di esposizione (UNI 11104) XS2, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.11.a",
+      "Name": "Calcestruzzo durevole preconfezionato XS2 classe di lavorabilità S3 (semifluida), classe di esposizione XS2, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XS2 classe di lavorabilità S3 (semifluida), classe di esposizione XS2, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.11, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.12",
+      "Name": "Calcestruzzo durevole preconfezionato XS3",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, contenuto minimo di cemento 360 kg/mc, in classe di esposizione (UNI 11104) XS3, e con classe di resistenza a 28 giorni di maturazionedi:"
+    },
+    {
+      "Code": "PR-B.02.12.a",
+      "Name": "Calcestruzzo durevole preconfezionato XS3 classe di lavorabilità S3 (semifluida), classe di esposizione XS3, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XS3 classe di lavorabilità S3 (semifluida), classe di esposizione XS3, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.12, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.13",
+      "Name": "Calcestruzzo durevole preconfezionato XF1",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati conformi alla UNI EN 12620 di adeguata resistenza al gelo/disgelo, diam. Max 30 mm, contenuto minimo di cemento 320 kg/mc, in classe di esposizione (UNI 11104) XF1, e con classe di resistenza a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.13.a",
+      "Name": "Calcestruzzo durevole preconfezionato XF1 classe di lavorabilità S3 (semifluida), classe di esposizione XF1, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XF1 classe di lavorabilità S3 (semifluida), classe di esposizione XF1, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.13.b",
+      "Name": "Calcestruzzo durevole preconfezionato XF1 classe di lavorabilità S3 (semifluida), classe di esposizione XF1, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XF1 classe di lavorabilità S3 (semifluida), classe di esposizione XF1, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.13, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.14",
+      "Name": "Calcestruzzo durevole preconfezionato XF2",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UN IEN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati conformi alla UNI EN 12620 di adeguata resistenza al gelo/disgelo, diam. Max 30 mm, contenuo di cemento 340 kg/mc, in classe di esposizione (UNI 11104) XF2, e con classe di resistenza a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.14.a",
+      "Name": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 25/30",
+      "Definition": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 25/30",
+      "Description": "Sottovoce dell'articolo PR-B.02.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.14.b",
+      "Name": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.14.c",
+      "Name": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.14.d",
+      "Name": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.14.e",
+      "Name": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XF2 classe di lavorabilità S3 (semifluida), classe di esposizione XF2, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.14, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.15",
+      "Name": "Calcestruzzo durevole preconfezionato XF3",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati conformi alla UNI EN 12620 di adeguata resistenza al gelo/disgelo, diam. Max 30 mm, contenuto di cemento 340 kg/mc, in classe di esposizione (UNI 11104) XF3, e con classe di resistenza a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.15.a",
+      "Name": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 25/30",
+      "Definition": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 25/30",
+      "Description": "Sottovoce dell'articolo PR-B.02.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.15.b",
+      "Name": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.15.c",
+      "Name": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.15.d",
+      "Name": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.15.e",
+      "Name": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XF3 classe di lavorabilità S3 (semifluida), classe di esposizione XF3, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.15, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.16",
+      "Name": "Calcestruzzo durevole preconfezionato XF4",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati conformi alla UNI EN 12620 di adeguata resistenza al gelo/disgelo, diam. Max 30 mm, contenuto di cemento 360 kg/mc, in classe di esposizione (UNI 11104) XF4, e con classe di resistenza a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.16.a",
+      "Name": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.16.b",
+      "Name": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.16.c",
+      "Name": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.16.d",
+      "Name": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.16.e",
+      "Name": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 45/55",
+      "Definition": "Calcestruzzo durevole preconfezionato XF4 classe di lavorabilità S3 (semifluida), classe di esposizione XF4, C 45/55",
+      "Description": "Sottovoce dell'articolo PR-B.02.16, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.17",
+      "Name": "Calcestruzzo durevole preconfezionato XA1",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, cementi resistenti ai solfati secondo la norma UNI 9156 320 kg/mc, in classe di esposizione (UNI 11104) XA1, e con classe di resistenza a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.17.a",
+      "Name": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 28/35",
+      "Definition": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 28/35",
+      "Description": "Sottovoce dell'articolo PR-B.02.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.17.b",
+      "Name": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 30/37",
+      "Definition": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 30/37",
+      "Description": "Sottovoce dell'articolo PR-B.02.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.17.c",
+      "Name": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.17.d",
+      "Name": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XA1 classe di lavorabilità S3 (semifluida), classe di esposizione XA1, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.17, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.18",
+      "Name": "Calcestruzzo durevole preconfezionato XA2",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, Cementi resistenti ai solfati secondo la norma UNI 9156 340 kg/mc, in classe di esposizione (UNI 11104) XA2, e con resistenza caratteristica cubica a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.18.a",
+      "Name": "Calcestruzzo durevole preconfezionato XA2 classe di lavorabilità S3 (semifluida), classe di esposizione XA2, C 32/40",
+      "Definition": "Calcestruzzo durevole preconfezionato XA2 classe di lavorabilità S3 (semifluida), classe di esposizione XA2, C 32/40",
+      "Description": "Sottovoce dell'articolo PR-B.02.18, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.18.b",
+      "Name": "Calcestruzzo durevole preconfezionato XA2 classe di lavorabilità S3 (semifluida), classe di esposizione XA2, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XA2 classe di lavorabilità S3 (semifluida), classe di esposizione XA2, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.18, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "PR-B.02.19",
+      "Name": "Calcestruzzo durevole preconfezionato XA3",
+      "Definition": "Conglomerato durevole preconfezionato a prestazione garantita, in accordo alla norma UNI EN 206, classe di consistenza S3 semifluida (slump mm 100 – 150) allo scarico dalla betoniera confezionato con aggregati idonei inerte diam. Max 30 mm, Cementi resistenti ai solfati secondo la norma UNI 9156 360 kg/mc, in classe di esposizione (UNI 11104) XA3, e con resistenza caratteristica cubica a 28 giorni di maturazione di:"
+    },
+    {
+      "Code": "PR-B.02.19.a",
+      "Name": "Calcestruzzo durevole preconfezionato XA3 classe di lavorabilità S3 (semifluida), classe di esposizione XA3, C 35/45",
+      "Definition": "Calcestruzzo durevole preconfezionato XA3 classe di lavorabilità S3 (semifluida), classe di esposizione XA3, C 35/45",
+      "Description": "Sottovoce dell'articolo PR-B.02.19, di cui vale la descrizione estesa."
+    },
+    {
+      "Code": "TPL",
+      "Name": "Template di modellazione",
+      "Definition": "Template delle informazioni richieste dalla Regione per modellare in modo coerente gli elementi. Ogni template elenca le proprietà che il modellatore deve compilare, senza valori. I template non sono collegati alle voci di costo: un elemento si associa a una voce confrontando i valori delle sue proprietà."
+    },
+    {
+      "Code": "TPL-ClayMasonryWall",
+      "Name": "Muratura in laterizio",
+      "Definition": "Template di modellazione di un muro in elementi di laterizio posati con malta: proprietà richieste dalla Regione, da compilare da parte del modellatore. Quelle obbligatorie (funzione portante e larghezza del blocco) identificano la voce di costo corrispondente insieme allo spessore del muro calcolato dal modello."
+    },
+    {
+      "Code": "TPL-Duct",
+      "Name": "Canale d'aria",
+      "Definition": "Template di modellazione di un tratto di canale d'aria: proprietà richieste dalla Regione, da compilare da parte del modellatore. Quelle obbligatorie (forma della sezione e diametro o larghezza nominale) identificano la voce di costo corrispondente; tipo di giunzione e spessore della lamiera sono facoltativi."
+    },
+    {
+      "Code": "TPL-ETICS",
+      "Name": "Sistema a cappotto (ETICS)",
+      "Definition": "Template di modellazione di un sistema di isolamento termico a cappotto, modellato come rivestimento a sé con uno strato per ogni componente (adesivo, pannello isolante, rasante con rete, finitura). Lo spessore dell'isolante si legge dallo spessore dello strato isolante."
+    },
+    {
+      "Code": "TPL-FireHoseCabinet",
+      "Name": "Cassetta antincendio",
+      "Definition": "Template di modellazione di una cassetta antincendio: proprietà richieste dalla Regione, da compilare da parte del modellatore. Quelle obbligatorie (lunghezza e diametro della manichetta, tipo di installazione) identificano la voce di costo corrispondente."
+    },
+    {
+      "Code": "TPL-FloorCovering",
+      "Name": "Pavimento resiliente",
+      "Definition": "Template di modellazione di un pavimento resiliente posato in teli, modellato come rivestimento a sé con uno strato per il materiale del pavimento. Lo spessore si legge dallo spessore dello strato; reazione al fuoco e giunti saldati a caldo sono facoltativi."
+    },
+    {
+      "Code": "TPL-InternalDoor",
+      "Name": "Porta interna",
+      "Definition": "Template di modellazione di una porta interna: proprietà richieste dalla Regione, da compilare da parte del modellatore. Quelle obbligatorie (tipo di apertura, superficie, struttura e aspetto del pannello) identificano la voce di costo corrispondente; l'essenza vale per le porte impiallacciate."
+    },
+    {
+      "Code": "TPL-RibbedBlockSlab",
+      "Name": "Solaio in laterocemento a nervature e blocchi",
+      "Definition": "Template di modellazione di un solaio a nervature (travetti prefabbricati o nervature gettate in opera) con blocchi di laterizio interposti e cappa in calcestruzzo: proprietà richieste dalla Regione. Il modellatore compila funzione portante, metodo di getto e interasse dei travetti; lo spessore complessivo si ricava dalle quantità esportate dalla geometria. Quelle obbligatorie identificano la voce di costo corrispondente. Le classi di prodotto collegate (blocchi di laterizio, travetti prefabbricati, acciaio, calcestruzzo) sono componenti possibili: nessuna è obbligatoria, perché ad esempio le nervature possono essere gettate in opera invece che con travetti prefabbricati. Le proprietà dei componenti sono raggruppate in un gruppo di proprietà per componente (ClayBlock, PrecastJoist) quando IFC non ha una proprietà equivalente del solaio; le classi del calcestruzzo e dell'acciaio usano le proprietà IFC degli elementi in calcestruzzo e si riferiscono ai componenti di questo solaio."
+    },
+    {
+      "Code": "TPL-Window",
+      "Name": "Finestra",
+      "Definition": "Template di modellazione di una finestra o portafinestra: proprietà richieste dalla Regione, da compilare da parte del modellatore. Quelle obbligatorie (posizione, classi di prestazione e trasmittanza termica) identificano la voce di costo corrispondente insieme alla superficie calcolata dal modello; vetro e profondità del telaio sono facoltativi."
+    }
+  ],
+  "Properties": [
+    {
+      "Code": "RV_CompressiveStrengthPerpendicular",
+      "Name": "Resistenza a compressione perpendicolare ai fori",
+      "Definition": "Resistenza a compressione di un elemento per muratura caricato in direzione perpendicolare ai fori, cioè parallela ai piani di posa."
+    },
+    {
+      "Code": "RV_HotWeldedJoints",
+      "Name": "Giunti saldati a caldo",
+      "Definition": "Indica se i giunti di un pavimento in teli sono fresati e sigillati a caldo con un cordone continuo termoplastico."
+    },
+    {
+      "Code": "RV_JoistSpacing",
+      "Name": "Interasse dei travetti",
+      "Definition": "Distanza tra gli assi dei travetti o delle nervature di un solaio."
+    },
+    {
+      "Code": "RV_MaxSuperimposedLoad",
+      "Name": "Sovraccarico massimo",
+      "Definition": "Carichi fissi e di esercizio massimi, oltre al peso proprio, per unità di superficie, come indicato nel prezzario. Si esprime come forza per unità di superficie (kN/m²) o, dove il prezzario lo fa, come massa per unità di superficie (kg/m²); le due si confrontano tramite l'accelerazione di gravità."
+    },
+    {
+      "Code": "RV_MaximumSpan",
+      "Name": "Luce massima",
+      "Definition": "Luce massima per cui vale la voce del solaio."
+    },
+    {
+      "Code": "RV_NominalThickness",
+      "Name": "Spessore nominale",
+      "Definition": "Spessore nominale di un prodotto in teli o lastre, come un rivestimento da pavimento; nel modello, lo spessore del suo strato di materiale."
+    },
+    {
+      "Code": "RV_SheetThickness",
+      "Name": "Spessore della lamiera",
+      "Definition": "Spessore della lamiera metallica di cui è fatto un canale o un altro prodotto in lamiera."
+    },
+    {
+      "Code": "RV_ToppingThickness",
+      "Name": "Spessore della cappa",
+      "Definition": "Spessore della cappa in calcestruzzo gettata in opera di un solaio a nervature, sopra i blocchi. Si legge dallo spessore dello strato della cappa nel modello."
+    }
+  ]
+}

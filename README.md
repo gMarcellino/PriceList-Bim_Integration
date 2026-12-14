@@ -12,3 +12,4 @@ Data accompanying the paper submitted to ITcon (Journal of Information Technolog
 
 ## Licence
 
+The contents of this repository are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0); see `LICENSE`.

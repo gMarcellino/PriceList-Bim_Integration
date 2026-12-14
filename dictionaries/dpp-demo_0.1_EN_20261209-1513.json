@@ -1,0 +1,379 @@
+{
+  "ModelVersion": "2.0",
+  "OrganizationCode": "LIE",
+  "DictionaryCode": "dpp-demo",
+  "DictionaryName": "Demo Building Products DPP (fictitious)",
+  "DictionaryVersion": "0.1",
+  "LanguageIsoCode": "EN",
+  "LanguageOnly": false,
+  "UseOwnUri": false,
+  "Status": "Preview",
+  "Classes": [
+    {
+      "Code": "DBP-HR4520",
+      "Name": "Demo HR45-20 recessed fire hose cabinet, DN 45 lay-flat hose 20 m",
+      "ClassType": "Class",
+      "Definition": "Recessed fire hose cabinet with a 20 m DN 45 lay-flat hose on a cradle and a 12 mm nozzle, hose system to EN 671-2.",
+      "Description": "Fictitious product of the fictitious manufacturer Demo Building Products, created only to test the recognition of cost items from IFC models (CONCALMA research project). It is not a real product and its values are not declared by any manufacturer. Product data template: cpr-dt class DT-EN671-2.",
+      "RelatedIfcEntityNamesList": [
+        "IfcFireSuppressionTerminal"
+      ],
+      "ClassProperties": [
+        {
+          "Code": "DBP-HR4520-HoseSupportType_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/HoseSupportType_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "PredefinedValue": "Type 2 - Cradle"
+        },
+        {
+          "Code": "DBP-HR4520-HoseBore_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/HoseBore_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "Unit": "mm",
+          "PredefinedValue": "45"
+        },
+        {
+          "Code": "DBP-HR4520-HoseLength_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/HoseLength_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "Unit": "m",
+          "PredefinedValue": "20"
+        },
+        {
+          "Code": "DBP-HR4520-NozzleEquivalentDiameter_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/NozzleEquivalentDiameter_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "Unit": "mm",
+          "PredefinedValue": "12"
+        },
+        {
+          "Code": "DBP-HR4520-MaximumWorkingPressure_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/MaximumWorkingPressure_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "Unit": "MPa",
+          "PredefinedValue": "1.2"
+        },
+        {
+          "Code": "DBP-HR4520-DischargeType_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/DischargeType_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "PredefinedValue": "Jet"
+        },
+        {
+          "Code": "DBP-HR4520-KCoefficient_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/KCoefficient_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "PredefinedValue": "85"
+        },
+        {
+          "Code": "DBP-HR4520-ResistanceToInternalPressure_EN671-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ResistanceToInternalPressure_EN671-2",
+          "PropertySet": "CPR_EN671-2",
+          "PredefinedValue": "Pass"
+        },
+        {
+          "Code": "DBP-HR4520-HoseReelMountingType",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HoseReelMountingType",
+          "PropertySet": "Pset_FireSuppressionTerminalTypeHoseReel",
+          "PredefinedValue": "CABINET_RECESSED"
+        }
+      ]
+    },
+    {
+      "Code": "DBP-PG16",
+      "Name": "Demo PG16 clay block for beam-and-block floors, height 160 mm",
+      "ClassType": "Class",
+      "Definition": "Non-resistant clay block for beam-and-block floor systems with lattice joists, 160 x 250 x 480 mm, to EN 15037-3.",
+      "Description": "Fictitious product of the fictitious manufacturer Demo Building Products, created only to test the recognition of cost items from IFC models (CONCALMA research project). It is not a real product and its values are not declared by any manufacturer. Product data template: cpr-dt class DT-EN15037-3.",
+      "RelatedIfcEntityNamesList": [
+        "IfcBuildingElementPart"
+      ],
+      "ClassProperties": [
+        {
+          "Code": "DBP-PG16-BlockType_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/BlockType_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "PredefinedValue": "NR"
+        },
+        {
+          "Code": "DBP-PG16-MechanicalResistanceClass_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/MechanicalResistanceClass_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "PredefinedValue": "R2"
+        },
+        {
+          "Code": "DBP-PG16-MinimumDimensionsClass_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/MinimumDimensionsClass_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "PredefinedValue": "N1"
+        },
+        {
+          "Code": "DBP-PG16-DimensionalToleranceClass_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/DimensionalToleranceClass_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "PredefinedValue": "T1"
+        },
+        {
+          "Code": "DBP-PG16-Height_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/Height_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "Unit": "mm",
+          "PredefinedValue": "160"
+        },
+        {
+          "Code": "DBP-PG16-Width_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/Width_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "Unit": "mm",
+          "PredefinedValue": "250"
+        },
+        {
+          "Code": "DBP-PG16-Length_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/Length_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "Unit": "mm",
+          "PredefinedValue": "480"
+        },
+        {
+          "Code": "DBP-PG16-ResistanceToConcentratedLoad_EN15037-3",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ResistanceToConcentratedLoad_EN15037-3",
+          "PropertySet": "CPR_EN15037-3",
+          "Unit": "kN",
+          "PredefinedValue": "1.5"
+        },
+        {
+          "Code": "DBP-PG16-GrossDryDensity_EN772-13",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/GrossDryDensity_EN772-13",
+          "PropertySet": "CPR_EN15037-3",
+          "Unit": "kg/m³",
+          "PredefinedValue": "800"
+        }
+      ]
+    },
+    {
+      "Code": "DBP-EPS60",
+      "Name": "Demo EPS 200 thermal insulation board for ETICS, thickness 60 mm",
+      "ClassType": "Material",
+      "Definition": "Expanded polystyrene (EPS) board for external thermal insulation composite systems, 60 mm thick, to EN 13163.",
+      "Description": "Fictitious product of the fictitious manufacturer Demo Building Products, created only to test the recognition of cost items from IFC models (CONCALMA research project). It is not a real product and its values are not declared by any manufacturer. Product data template: cpr-dt class DT-EN13163.",
+      "RelatedIfcEntityNamesList": [
+        "IfcMaterial"
+      ],
+      "ClassProperties": [
+        {
+          "Code": "DBP-EPS60-ProductType_EN13163",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ProductType_EN13163",
+          "PropertySet": "CPR_EN13163",
+          "PredefinedValue": "EPS 200"
+        },
+        {
+          "Code": "DBP-EPS60-DesignationCode_EN13163",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/DesignationCode_EN13163",
+          "PropertySet": "CPR_EN13163",
+          "PredefinedValue": "EPS EN 13163 T(2)-L(2)-W(2)-S(2)-P(5)-BS250-CS(10)200-DS(N)2"
+        },
+        {
+          "Code": "DBP-EPS60-Thickness_EN823",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/Thickness_EN823",
+          "PropertySet": "CPR_EN13163",
+          "Unit": "mm",
+          "PredefinedValue": "60"
+        },
+        {
+          "Code": "DBP-EPS60-ThicknessToleranceClass_EN13163",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ThicknessToleranceClass_EN13163",
+          "PropertySet": "CPR_EN13163",
+          "PredefinedValue": "T(2)"
+        },
+        {
+          "Code": "DBP-EPS60-ThermalConductivity_EN12667",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ThermalConductivity_EN12667",
+          "PropertySet": "CPR_EN13163",
+          "Unit": "W/(m·K)",
+          "PredefinedValue": "0.033"
+        },
+        {
+          "Code": "DBP-EPS60-ThermalResistance_EN12667",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ThermalResistance_EN12667",
+          "PropertySet": "CPR_EN13163",
+          "Unit": "m²·K/W",
+          "PredefinedValue": "1.8"
+        },
+        {
+          "Code": "DBP-EPS60-CompressiveStress10_EN826",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/CompressiveStress10_EN826",
+          "PropertySet": "CPR_EN13163",
+          "Unit": "kPa",
+          "PredefinedValue": "200"
+        },
+        {
+          "Code": "DBP-EPS60-BendingStrength_EN12089",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/BendingStrength_EN12089",
+          "PropertySet": "CPR_EN13163",
+          "Unit": "kPa",
+          "PredefinedValue": "250"
+        },
+        {
+          "Code": "DBP-EPS60-ReactionToFire_EN13501-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ReactionToFire_EN13501-1",
+          "PropertySet": "CPR_EN13163",
+          "PredefinedValue": "E"
+        },
+        {
+          "Code": "DBP-EPS60-MassDensity",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MassDensity",
+          "PropertySet": "Pset_MaterialCommon",
+          "Unit": "kg/m³",
+          "PredefinedValue": "33"
+        }
+      ]
+    },
+    {
+      "Code": "DBP-DR-OAK-SC",
+      "Name": "Demo internal door, flush oak-veneered solid-core leaf",
+      "ClassType": "Class",
+      "Definition": "Internal pedestrian doorset with a flush oak-veneered solid-core leaf, to EN 14351-2.",
+      "Description": "Fictitious product of the fictitious manufacturer Demo Building Products, created only to test the recognition of cost items from IFC models (CONCALMA research project). It is not a real product and its values are not declared by any manufacturer. Product data template: cpr-dt class DT-EN14351-2.",
+      "RelatedIfcEntityNamesList": [
+        "IfcDoor"
+      ],
+      "ClassProperties": [
+        {
+          "Code": "DBP-DR-OAK-SC-IntendedUse_EN14351-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/IntendedUse_EN14351-2",
+          "PropertySet": "CPR_EN14351-2",
+          "PredefinedValue": "c - Communication only"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-ReactionToFire_EN13501-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ReactionToFire_EN13501-1",
+          "PropertySet": "CPR_EN14351-2",
+          "PredefinedValue": "D-s2,d0"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-AirborneSoundInsulation_ENISO717-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/AirborneSoundInsulation_ENISO717-1",
+          "PropertySet": "CPR_EN14351-2",
+          "Unit": "dB",
+          "PredefinedValue": "28"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-OperatingForces_EN14351-2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/OperatingForces_EN14351-2",
+          "PropertySet": "CPR_EN14351-2",
+          "PredefinedValue": "npd"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-Species",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Species",
+          "Description": "On the material of the IFC material constituent 'Framing' (door panel) of the door.",
+          "PropertySet": "Pset_MaterialWood",
+          "PredefinedValue": "Oak"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-Layup",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Layup",
+          "Description": "On the material of the IFC material constituent 'Framing' (door panel) of the door.",
+          "PropertySet": "Pset_MaterialWood",
+          "PredefinedValue": "Solid core"
+        },
+        {
+          "Code": "DBP-DR-OAK-SC-AppearanceGrade",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AppearanceGrade",
+          "Description": "On the material of the IFC material constituent 'Framing' (door panel) of the door.",
+          "PropertySet": "Pset_MaterialWood",
+          "PredefinedValue": "Flush veneered"
+        }
+      ]
+    },
+    {
+      "Code": "DBP-W70150",
+      "Name": "Demo AL70 aluminium single-casement window 700 x 1500 mm",
+      "ClassType": "Class",
+      "Definition": "Aluminium single-casement window without thermal break, 700 x 1500 mm, double glazing 8-16-8, to EN 14351-1.",
+      "Description": "Fictitious product of the fictitious manufacturer Demo Building Products, created only to test the recognition of cost items from IFC models (CONCALMA research project). It is not a real product and its values are not declared by any manufacturer. Product data template: cpr-dt class DT-EN14351-1.",
+      "RelatedIfcEntityNamesList": [
+        "IfcWindow"
+      ],
+      "ClassProperties": [
+        {
+          "Code": "DBP-W70150-PartitioningType",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PartitioningType",
+          "PropertySet": "Attributes",
+          "PredefinedValue": "SINGLE_PANEL"
+        },
+        {
+          "Code": "DBP-W70150-ProductType_EN14351-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ProductType_EN14351-1",
+          "PropertySet": "CPR_EN14351-1",
+          "PredefinedValue": "Window"
+        },
+        {
+          "Code": "DBP-W70150-AirPermeabilityClass_EN12207",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/AirPermeabilityClass_EN12207",
+          "PropertySet": "CPR_EN14351-1",
+          "PredefinedValue": "2"
+        },
+        {
+          "Code": "DBP-W70150-WatertightnessClass_EN12208",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/WatertightnessClass_EN12208",
+          "PropertySet": "CPR_EN14351-1",
+          "PredefinedValue": "8A"
+        },
+        {
+          "Code": "DBP-W70150-WindLoadResistanceClass_EN12210",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/WindLoadResistanceClass_EN12210",
+          "PropertySet": "CPR_EN14351-1",
+          "PredefinedValue": "3"
+        },
+        {
+          "Code": "DBP-W70150-ThermalTransmittance_ENISO10077-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/ThermalTransmittance_ENISO10077-1",
+          "PropertySet": "CPR_EN14351-1",
+          "Unit": "W/(m²·K)",
+          "PredefinedValue": "5.2"
+        },
+        {
+          "Code": "DBP-W70150-AirborneSoundInsulation_ENISO717-1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/AirborneSoundInsulation_ENISO717-1",
+          "PropertySet": "CPR_EN14351-1",
+          "Unit": "dB",
+          "PredefinedValue": "32"
+        },
+        {
+          "Code": "DBP-W70150-LightTransmittance_EN410",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/LIE/cpr-dt/0.3/prop/LightTransmittance_EN410",
+          "PropertySet": "CPR_EN14351-1",
+          "PredefinedValue": "0.78"
+        },
+        {
+          "Code": "DBP-W70150-GlassLayers",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlassLayers",
+          "PropertySet": "Pset_DoorWindowGlazingType",
+          "PredefinedValue": "2"
+        },
+        {
+          "Code": "DBP-W70150-GlassThickness1",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlassThickness1",
+          "PropertySet": "Pset_DoorWindowGlazingType",
+          "Unit": "mm",
+          "PredefinedValue": "8"
+        },
+        {
+          "Code": "DBP-W70150-GlassThickness2",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlassThickness2",
+          "PropertySet": "Pset_DoorWindowGlazingType",
+          "Unit": "mm",
+          "PredefinedValue": "8"
+        },
+        {
+          "Code": "DBP-W70150-LiningDepth",
+          "PropertyUri": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LiningDepth",
+          "PropertySet": "Pset_WindowLiningProperties",
+          "Unit": "mm",
+          "PredefinedValue": "85"
+        }
+      ]
+    }
+  ]
+}
